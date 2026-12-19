@@ -7,7 +7,7 @@
 A tiny time string parser/formatter for the `w d h m s ms` vocabulary.
 
 [![npm version](https://img.shields.io/npm/v/f4t.svg)](https://www.npmjs.com/package/f4t)
-[![license](https://img.shields.io/npm/l/f4t.svg)](https://github.com/otnc/f4t#license)
+[![license](https://img.shields.io/npm/l/f4t.svg)](https://github.com/betterlib/f4t#license)
 
 </div>
 

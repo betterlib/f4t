@@ -30,7 +30,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/f4t.git"
+    "url": "git+https://github.com/betterlib/f4t.git"
   },
   "keywords": [
     "time",
@@ -47,9 +47,9 @@
   "author": "otoneko.",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/otnc/f4t/issues"
+    "url": "https://github.com/betterlib/f4t/issues"
   },
-  "homepage": "https://github.com/otnc/f4t#readme",
+  "homepage": "https://github.com/betterlib/f4t#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",

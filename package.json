@@ -1,6 +1,6 @@
 {
   "name": "f4t",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "formatter for timestamps — a tiny time string parser/formatter (w/d/h/m/s/ms) with negative time support.",
   "main": "dist/index.cjs",
   "module": "dist/index.js",
